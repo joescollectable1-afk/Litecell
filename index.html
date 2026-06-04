@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Litecell Miner</title>
+    <meta name="description" content="Litecell lightweight mobile-friendly PoW miner demo" />
+    <link rel="manifest" href="manifest.json" />
+    <link rel="stylesheet" href="style.css" />
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 100 100%27><text y=%27.9em%27 font-size=%2790%27>📱</text></svg>">
+  </head>
+  <body>
+    <div class="container">
+      <header>
+        <h1>⚡ Litecell</h1>
+        <p class="subtitle">Mine on your phone • 35s blocks</p>
+      </header>
+
+      <div class="wallet-section">
+        <button id="connectWallet" class="wallet-btn">Connect Wallet</button>
+        <p id="walletAddress" class="wallet-address"></p>
+      </div>
+
+      <div class="stats">
+        <div class="stat">
+          <span id="hashrate">0</span> H/s
+          <small>Hashrate</small>
+        </div>
+        <div class="stat">
+          <span id="blocks">0</span>
+          <small>Blocks Found</small>
+        </div>
+        <div class="stat">
+          <span id="balance">0.000000</span> $CELL
+          <small>Balance</small>
+        </div>
+      </div>
+
+      <div class="mining-area">
+        <button id="mineBtn" class="mine-button">START MINING</button>
+        <div id="status" class="status">Ready • Battery optimized</div>
+      </div>
+
+      <div class="info">
+        <p><strong>DePIN + Lightweight PoW</strong></p>
+        <p>35-second block times • Mine while charging</p>
+      </div>
+    </div>
+
+    <script src="app.js"></script>
+    <script>
+      // Simple wallet mock (replace with real Web3 for production)
+      window.mockWallet = {
+        address: null,
+        connected: false
+      };
+    </script>
+  </body>
+</html>

@@ -1,0 +1,8 @@
+{
+  "name": "Litecell Miner (demo)",
+  "short_name": "Litecell",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#071023",
+  "theme_color": "#ffcc00"
+}
